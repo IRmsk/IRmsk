@@ -4,6 +4,8 @@ I build tools for **Minecraft server administration**, **LLM infrastructure**, a
 
 #### 🔧 Main Projects
 
+![pace-forge release](https://img.shields.io/github/v/release/IRmsk/pace-forge?label=pace-forge&color=4c8bf5) ![pace-forge stars](https://img.shields.io/github/stars/IRmsk/pace-forge?label=stars&color=f5a623)
+
 **Minecraft tooling**
 
 | Project | What it does |
@@ -23,7 +25,7 @@ I build tools for **Minecraft server administration**, **LLM infrastructure**, a
 
 | Project | What it does |
 |---|---|
-| [**pace-forge**](https://github.com/IRmsk/pace-forge) | 运动世界校园 client — pure Rust, local Geetest solver, seven-step payload self-check, 250 tests. |
+| [**pace-forge**](https://github.com/IRmsk/pace-forge) | 运动世界校园 client — pure Rust, local Geetest solver, seven-step payload self-check, 500+ tests. |
 
 #### 🛠 Tech Stack
 
