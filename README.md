@@ -20,7 +20,7 @@ Unofficial client for 运动世界校园 (campus running app). Pure Rust — no 
 
 | Project | What it does |
 |---|---|
-| [**mc-scanner-v3**](https://github.com/IRmsk/mc-scanner-v3) | Server scanner and probe: port scan, SLP detection, auth-mode identification, observer bots, web dashboard. Pure Python, 40+ protocol versions, 277 tests, GPL-3.0. |
+| [**mc-scanner-v3**](https://github.com/IRmsk/mc-scanner-v3) | Server scanner and probe: port scan, SLP detection, auth-mode identification, observer bots, web dashboard. Pure Python, 40+ protocol versions, 318 tests, GPL-3.0. |
 | [**auto-mlg**](https://github.com/IRmsk/auto-mlg) | Forge mod for 1.20.1 — water-bucket MLG on fall, no item consumption, no OP required. |
 
 #### 🔌 LLM & automation
